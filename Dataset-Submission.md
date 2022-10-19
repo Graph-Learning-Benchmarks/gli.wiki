@@ -1,1 +1,1 @@
-This is the gli dataset submission guidline.
+This is the gli dataset submission guideline.
