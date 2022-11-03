@@ -9,14 +9,14 @@ The workflow of contributing a new dataset is shown in the following figure. The
 - [Step 3: Upload JSON and Auxiliary Files to GitHub](#step-3-upload-json-and-auxiliary-files-to-github)
 - [Step 4: Test, Review, and Revise](#step-4-test-review-and-revise)
 
-![Contribution-Workflow](./img/GLI-Contribution-Workflow.png)
+![Contribution-Workflow](https://github.com/Graph-Learning-Benchmarks/gli/blob/ffc7035196df42e871c7cc708c5e9735529fd7db/img/GLI-Contribution-Workflow.png)
 
 ## Step 1: Convert Raw Data to Standard GLI Format
 
 
 ### File Structure
 
-![File-Structure](./img/GLI-File-Structure.png)
+![File-Structure](https://github.com/Graph-Learning-Benchmarks/gli/blob/ffc7035196df42e871c7cc708c5e9735529fd7db/img/GLI-File-Structure.png)
 
 At a high level, the GLI format consists of three types of files for each dataset, as shown in the figure above. 
 
