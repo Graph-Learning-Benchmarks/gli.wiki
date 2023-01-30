@@ -52,7 +52,7 @@ Concretely, one can follow the following procedure to complete the data conversi
 
 ## Step 2: Upload NumPy Data Files to Cloud Storage
 
-Please upload the .npz files obtained in the last step to our cloud storage by visiting [this URL](tinyurl.com/glifileupload). Then you can check the download links of your uploaded .npz files at [this webpage](tinyurl.com/glifilelink). 
+Please upload the .npz files obtained in the last step to our cloud storage by visiting [this URL](https://tinyurl.com/glifileupload). Then you can check the download links of your uploaded .npz files at [this webpage](https://tinyurl.com/glifilelink). 
 
 Please build a dictionary with each key corresponding to one .npz file and the value corresponding to the download link, and store it in a file named `urls.json`.
 
