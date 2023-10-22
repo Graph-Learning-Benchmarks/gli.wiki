@@ -52,10 +52,7 @@ Concretely, one can follow the following procedure to complete the data conversi
 
 ## Step 2: Upload NumPy Data Files to Cloud Storage
 
-Please upload the .npz files obtained in the last step to our cloud storage by visiting [this URL](https://tinyurl.com/glifileupload). Then you can check the download links of your uploaded .npz files at [this webpage](https://tinyurl.com/glifilelink). 
-
-Please build a dictionary with each key corresponding to one .npz file and the value corresponding to the download link, and store it in a file named `urls.json`.
-
+Please upload the .npz files obtained in the last step to our cloud storage by visiting [this URL](https://tinyurl.com/glifileupload).
 
 ## Step 3: Upload JSON and Auxiliary Files to GitHub
 
@@ -75,8 +72,7 @@ datasets/<name>
 ├── LICENSE
 ├── metadata.json
 ├── task_<task_type>.json
-├── ...  # There might be multiple task configurations.
-└── urls.json
+└── ...  # There might be multiple task configurations.
 ```
 
 where `<name>` is the dataset name and `<task_type>` is one of the given tasks defined in [GLI Task Format](./FORMAT.md#gli-task-format).
@@ -86,8 +82,6 @@ where `<name>` is the dataset name and `<task_type>` is one of the given tasks d
 - `LICENSE`: The license associated to the dataset.
 - `metadata.json`: A json configuration file that stores the metadata of the graph dataset. See [GLI Data Format](./FORMAT.md#gli-data-format).
 - `task_<task_type>.json`：A task configuration file that stores an available task on the given dataset. See [GLI Task Format](./FORMAT.md#gli-task-format). Contributors can define multiple tasks on the same dataset. If there are multiple tasks with the same task type, use `task_<task_type>_<id>.json` to distinguish them, where `<id>` should be replaced by integers 1, 2, etc.
-- `urls.json`: A url configuration file that stores the downloading urls of the uploaded NumPy data files (.npz). See the [Step 2](#step-2-upload-numpy-data-files-to-cloud-storage) above for more details.
-
 
 #### Local Test
 
