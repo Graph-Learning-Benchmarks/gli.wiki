@@ -1,5 +1,8 @@
 # Overview of GLI File Structure
-<img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/a31a5110-4524-4098-adcc-0bcebf43c967" alt="GLI File Structure (Simplified)" width="50%" />
+<div style="text-align:center">
+    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/a31a5110-4524-4098-adcc-0bcebf43c967" alt="GLI File Structure (Simplified)" width="1000px" />
+</div>
+
 
 The figure above illustrates the structure of GLI file structure for a graph dataset. **Contributors only need to create `README.md`, `LICENSE`, and a conversion script `<dataset name>.ipynb`.** GLI provides multiple useful helper functions for graph dataset contribution in [`gli.io`](https://github.com/Graph-Learning-Benchmarks/gli/blob/main/gli/io.py). All relevant data files (`*.json`, `*.npz`) should be generated automatically by running the conversion script easily. An example of the conversion script is [`cora.ipynb`](https://github.com/Graph-Learning-Benchmarks/gli/blob/4b0e3098b29de0f61d2ba100a2f81d8caa8a7c51/datasets/cora/cora.ipynb).
 
@@ -12,7 +15,9 @@ Here is an explanation of each file:
 
 # Contribution Workflow in a Nutshell
 
-<img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/0e8e33ea-7e46-48a1-9782-73acadea5463" alt="GLI Contribution Workflow" width="50%" />
+<div style="text-align:center">
+    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/0e8e33ea-7e46-48a1-9782-73acadea5463" alt="GLI Contribution Workflow" width="1000px" />
+</div>
 
 Links:
 - [GLI Cloud Storage (Dropbox)](https://tinyurl.com/glifileupload)
