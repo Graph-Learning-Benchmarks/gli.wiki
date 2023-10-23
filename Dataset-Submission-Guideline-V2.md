@@ -1,3 +1,5 @@
+This wiki page provides a guideline for contributing a dataset. The guideline first introduces the GLI file structure required for each dataset, then provides a step-by-step instruction on dataset submission.
+
 # Overview of GLI File Structure
 <div style="text-align:center">
     <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/a31a5110-4524-4098-adcc-0bcebf43c967" alt="GLI File Structure (Simplified)" width="600px" />
