@@ -16,4 +16,4 @@ Here is an explanation of each file:
 
 Links:
 - [GLI Cloud Storage (Dropbox)](https://tinyurl.com/glifileupload)
-- [Dataset Submission Guideline (Legacy)](https://github.com/Graph-Learning-Benchmarks/gli/wiki/Dataset-Submission-Guideline)
+- [Dataset Submission Guideline (Legacy)](https://github.com/Graph-Learning-Benchmarks/gli/wiki/Dataset-Submission-Guideline-(Deprecated))
