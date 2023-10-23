@@ -1,6 +1,6 @@
 # Overview of GLI File Structure
 <div style="text-align:center">
-    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/a31a5110-4524-4098-adcc-0bcebf43c967" alt="GLI File Structure (Simplified)" width="1000px" />
+    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/a31a5110-4524-4098-adcc-0bcebf43c967" alt="GLI File Structure (Simplified)" width="600px" />
 </div>
 
 
@@ -16,7 +16,7 @@ Here is an explanation of each file:
 # Contribution Workflow in a Nutshell
 
 <div style="text-align:center">
-    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/0e8e33ea-7e46-48a1-9782-73acadea5463" alt="GLI Contribution Workflow" width="1000px" />
+    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/0e8e33ea-7e46-48a1-9782-73acadea5463" alt="GLI Contribution Workflow" width="700px" />
 </div>
 
 Links:
