@@ -83,7 +83,7 @@ In addition to the data conversion script, the contributors should also manually
 # Contribution Workflow in a Nutshell
 
 <div style="text-align:center">
-    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/0e8e33ea-7e46-48a1-9782-73acadea5463" alt="GLI Contribution Workflow" width="700px" />
+    <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/80a6b3e6-2383-484a-9cb5-79ee575ec0dd" alt="GLI Contribution Workflow" width="700px" />
 </div>
 
-Please find the link to [the **GLI cloud storage in Step 5** here](https://tinyurl.com/glifileupload). We also have [a more detailed dataset submission workflow](https://github.com/Graph-Learning-Benchmarks/gli/wiki/Detailed-Dataset-Submission-Workflow) for your reference.
+Please find the link to [the **GLI cloud storage in Step 4** here](https://tinyurl.com/glifileupload). We also have [a more detailed dataset submission workflow](https://github.com/Graph-Learning-Benchmarks/gli/wiki/Detailed-Dataset-Submission-Workflow) for your reference.
