@@ -1,4 +1,4 @@
-# Dataset Submission Guide
+# Detailed Dataset Submission Workflow
 
 ## Contribution Workflow
 
@@ -42,13 +42,9 @@ More detailed documentation about the concrete definition of the standard GLI fo
 Concretely, one can follow the following procedure to complete the data conversion.
 
 0. Decide your dataset name, let's call it `<name>`.
-1. Construct the `metadata.json` for your dataset by filling in the blanks in `templates/template/metadata.hjson`.
-2. Write code to extract the NumPy arrays needed by `metadata.json` and save them to .npz files by calling `gli.utils.save_data`.
-3. For each task in your dataset, construct the `task_<task_type>.json` by filling in the blanks in a suitable task template under `templates/template/`.
-4. Write code to extract the NumPy arrays needed by `task_<task_type>.json` and save them to .npz files by calling `gli.utils.save_data`.
-5. Merge the code in 2 and 4 into a Jupyter Notebook `<name>.ipynb` or a Python script `<name>.py`.
-
-
+1. Construct the `metadata.json` and the associated `*.npz` files for the graph data by calling `gli.io.save_graph()`.
+2. For each task in your dataset, construct the `task_<task_type>.json` and the associated `*.npz` files by calling `gli.io.save_task_<task_type>()`.
+3. Merge the code in 1 and 2 into a Jupyter Notebook `<name>.ipynb` or a Python script `<name>.py`.
 
 ## Step 2: Upload NumPy Data Files to Cloud Storage
 
