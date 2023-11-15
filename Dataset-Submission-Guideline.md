@@ -86,4 +86,7 @@ In addition to the data conversion script, the contributors should also manually
     <img src="https://github.com/Graph-Learning-Benchmarks/gli/assets/49838100/80a6b3e6-2383-484a-9cb5-79ee575ec0dd" alt="GLI Contribution Workflow" width="700px" />
 </div>
 
-Please find the link to [the **GLI cloud storage in Step 4** here](https://tinyurl.com/glifileupload). We also have [a more detailed dataset submission workflow](https://github.com/Graph-Learning-Benchmarks/gli/wiki/Detailed-Dataset-Submission-Workflow) for your reference.
+Notes:
+- Please find the link to [the **GLI cloud storage in Step 4** here](https://tinyurl.com/glifileupload). 
+- You can run `make pytest DATASET=<dataset name>` at the root of the repository to test your dataset implementation locally.
+- We also have [a more detailed dataset submission workflow](https://github.com/Graph-Learning-Benchmarks/gli/wiki/Detailed-Dataset-Submission-Workflow) for your reference.
