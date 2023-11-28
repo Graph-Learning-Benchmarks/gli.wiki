@@ -13,7 +13,7 @@ The GLI files consist of both files that the contributor creates manually and fi
 
 ## Data Conversion Script
 
-The data conversion script is a piece of code where the contributor preprocesses the raw data and *calls the GLI helper functions* to **convert the dataset into GLI format**. Here are some examples of the GLI helper functions provided in [`gli.io`](https://github.com/Graph-Learning-Benchmarks/gli/blob/main/gli/io.py):
+The data conversion script is a piece of code where the contributor preprocesses the raw data and *calls the GLI helper functions* to **convert the dataset into GLI format**. Here are some examples of the GLI helper functions provided in [`gli.io`](https://github.com/Graph-Learning-Benchmarks/gli/blob/main/gli/io):
 <details>
 <summary><code>gli.io.save_graph()</code></summary>
 
