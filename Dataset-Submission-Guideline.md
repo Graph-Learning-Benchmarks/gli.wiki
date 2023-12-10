@@ -70,7 +70,7 @@ In addition to the data conversion script, the contributors should also manually
 <details>
 <summary><code>README.md</code></summary>
 
-- A document that contains the necessary information about the dataset and task(s), including description, citation(s), available task(s), and extra required packages for `<dataset name>.ipynb` or `<dataset name>.py`.
+- A document that contains the necessary information about the dataset and task(s), including description, citation(s), available task(s), and extra required packages for `<dataset name>.ipynb` or `<dataset name>.py`. See [this template](https://github.com/Graph-Learning-Benchmarks/gli/blob/main/templates/dataset-folder/README.md) for details.
 </details>
 <details>
 <summary><code>LICENSE</code></summary>
